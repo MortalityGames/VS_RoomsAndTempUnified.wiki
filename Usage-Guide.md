@@ -3,8 +3,7 @@
 ## Creating Room Calculator Modules
 For when you wish to override how the room calculations work
 
-<details>
-<summary>1. Create a new class that implements IRoomCalculatorModule</summary>
+<details open><summary>1. Create a new class that implements IRoomCalculatorModule</summary>
 
 ```cs
 //This example forces all rooms to be cellars
@@ -52,8 +51,7 @@ public class MyRoomCalculatorModule : IRoomCalculatorModule
 ```
 </details>
 
-<details>
-<summary>2. Register your new IRoomCalculatorModule in you ModSystem</summary>
+<details open><summary>2. Register your new IRoomCalculatorModule in you ModSystem</summary>
 
 * _Also see [Dynamic Registering](https://github.com/MortalityGames/VS_RoomsAndTempUnified/wiki/_new#dynamic-registering)_
 ```cs
@@ -75,8 +73,7 @@ public class MyModSystem : ModSystem
 ## Creating Room Modules
 For when you wish to override how rooms behave
 
-<details>
-<summary>1. Create a new class that implements IRoomModule</summary>
+<details open><summary>1. Create a new class that implements IRoomModule</summary>
 
 ```cs
 //This example is from Shadehouses mod. If  'roomness' < 0 then reduce rooms temperature (opposite of a greenhouse)
@@ -116,8 +113,7 @@ public class ShadeRoomModule : IRoomModule
 ```
 </details>
 
-<details>
-<summary>2. Register your new IRoomModule in you ModSystem</summary>
+<details open><summary>2. Register your new IRoomModule in you ModSystem</summary>
 
 * _Also see [Dynamic Registering](https://github.com/MortalityGames/VS_RoomsAndTempUnified/wiki/_new#dynamic-registering)_
 ```cs
