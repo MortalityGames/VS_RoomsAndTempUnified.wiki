@@ -1,1 +1,1 @@
-Welcome to the VS_RoomsAndTempUnified wiki!
+# See [Usage Guide](https://github.com/MortalityGames/VS_RoomsAndTempUnified/wiki/Usage-Guide)
