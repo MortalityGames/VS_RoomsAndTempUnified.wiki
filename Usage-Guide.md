@@ -44,7 +44,7 @@ public class MyRoomCalculatorModule : IRoomCalculatorModule
     
     public void InitialiseRoom(RoomUnified room, RoomCalculator calculator, out EnumHandling handling)
     {
-	room.IsSmallRoom = true;	//Rooms are always a cellar
+	    room.IsSmallRoom = true;	//Rooms are always a cellar
         handling = EnumHandling.PassThrough;  //Allow other modules to modify room properties
     }
 }
